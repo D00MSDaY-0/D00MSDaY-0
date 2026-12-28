@@ -11,7 +11,7 @@ I'm Constanza, a software engineer from Chile 🎓. I build web, mobile and desk
 
 One day i'd like to work in Red Team, since that is my true passion: breaking things down so i can understand them and make them better. C'mon, isn't that what an engineer is supposed to do 👺? No? Oh...
 
-Until then, i keep learning cybersecurity 🥷🏻 and bringing it into everything i build. A limitation is a starting point, not a barrier.
+Until then, i keep learning cybersecurity 🛡️ and bringing it into everything i build. A limitation is a starting point, not a barrier.
 
 In my spare time i make game mods and my own apps 🎮, mostly because i want to know how things work inside (or because i wanted something that didn't exist). I also enjoy learning new languages, drawing, reading and going out on hikes 🌲. Big fan of nature, coffee ☕ and misty forests too.
 
@@ -111,18 +111,10 @@ I also like working with people! I was a student representative for two years an
 
 <br clear="both">
 
-<h3 align="left">Some stats!</h3>
-
-<img src="./assets/rocket.gif" width="200px" align="right" alt="">
-<img src="https://github-readme-stats.vercel.app/api?username=D00MSDaY-0&show_icons=true&theme=algolia&include_all_commits=true" alt="GitHub stats">
-<br>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=D00MSDaY-0&layout=compact&theme=algolia" alt="Most used languages">
-
-<br clear="both">
-
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" alt="">
 
+<img src="./assets/rocket.gif" width="200px" align="right" alt="">
 <h3 align="left">Projects below! ⏬</h3>
 
-- 🪞 [**App Espejo**](https://github.com/D00MSDaY-0/app-espejo-contenidos) *(in progress)*: a personal journal app. This repo holds its readings: Python, tests, signed content and weekly publishing with GitHub Actions. The app's code will be public once it's ready.
+- 📱 [**App Espejo**](https://github.com/D00MSDaY-0/app-espejo-contenidos) *(in progress)*: a personal journal app. This repo holds its readings: Python, tests, signed content and weekly publishing with GitHub Actions. The app's code will be public once it's ready.
 - 👗 [**Dressmaker mod**](https://github.com/D00MSDaY-0/dressmaker-mod) *(in progress)*: makes each customer in the game wear the dress you made for her. C#, Unity, BepInEx and Harmony.
